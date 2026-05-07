@@ -1,0 +1,13 @@
+# Dependencias del Directorio Telefónico MLF
+# Instalar con: pip install -r requirements.txt
+
+# Interfaz gráfica
+PyQt6>=6.6.0
+
+# Base de datos — PostgreSQL (desarrollo/pruebas)
+psycopg2-binary>=2.9.0
+
+# Base de datos — SQL Server (producción)
+# Requiere el driver ODBC de Microsoft instalado en el sistema operativo.
+# Descarga: https://learn.microsoft.com/en-us/sql/connect/odbc/download-odbc-driver-for-sql-server
+# pyodbc>=5.0.0
