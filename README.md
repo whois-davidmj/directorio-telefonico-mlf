@@ -7,7 +7,7 @@ Aplicación de escritorio en Python/PyQt6 para el directorio telefónico interno
 ```
 Directorio/
 ├── main.py                        ← Punto de entrada
-├── config.ini                     ← Credenciales de BD (NO subir al repo)
+├── config.ini                     ← Credenciales de BD (incluir propias)
 ├── requirements.txt
 ├── assets/
 │   ├── rosamlf.ico                ← Ícono de la bandeja del sistema
@@ -40,10 +40,10 @@ Edita `config.ini` con tus credenciales:
 [database]
 engine   = postgres     # o sqlserver para producción
 host     = localhost
-port     = 
-dbname   = 
-user     = 
-password = 
+port     = port
+dbname   = name
+user     = user
+password = password
 ```
 
 ### Prerequisito PostgreSQL
